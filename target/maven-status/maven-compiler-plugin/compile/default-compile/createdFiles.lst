@@ -1,0 +1,9 @@
+com\marcio\stream\decorator\PacoteFreteGratis.class
+com\marcio\stream\decorator\PacoteCashBack.class
+com\marcio\stream\decorator\PacoteCaixaSurpresa.class
+com\marcio\stream\DecoratorStreamApplication.class
+com\marcio\stream\decorator\PacoteDecorator.class
+com\marcio\stream\decorator\PacoteCartaoPlatinum.class
+com\marcio\stream\decorator\PacoteMultiplosDispositivos.class
+com\marcio\stream\assinatura\AssinaturaBase.class
+com\marcio\stream\assinatura\Assinatura.class
